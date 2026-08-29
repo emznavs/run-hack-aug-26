@@ -4,6 +4,8 @@ A live AI commentator for your runs. It watches your run as it happens — pace,
 
 Hackathon project — August 2026.
 
+Companion repo: [davidscode404/sonic-runner](https://github.com/davidscode404/sonic-runner).
+
 ---
 
 ## The idea
